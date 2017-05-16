@@ -26,8 +26,8 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - Materialize
 
 ## Módulos
-- [Eventos](https://github.com/discentes-imd/IntegraTI-API/wiki/Eventos)
-- [Jobs](https://github.com/discentes-imd/IntegraTI-API/wiki/Jobs)
+- [Eventos](https://github.com/discentes-imd/IntegraTI-Web/wiki/Eventos)
+- [Jobs](https://github.com/discentes-imd/IntegraTI-Web/wiki/Jobs)
 
 ## Referências
 [Angular 2 e 4](http://loiane.training/curso/angular-2/)
