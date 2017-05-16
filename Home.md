@@ -1,6 +1,6 @@
 Welcome to the IntegraTI-Web wiki!
 
-#Projeto
+# Projeto
 
 O projeto foi idealizado e é desenvolvido por alunos do Bacharelado em Tecnologia da Informação do Instituto Metrópole Digital.
 
@@ -22,8 +22,8 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 
 ## Tecnologias Utilizadas 
 
--Angular
--Materialize
+- Angular
+- Materialize
 
 ## Módulos
 - [Eventos](https://github.com/discentes-imd/IntegraTI-API/wiki/Eventos)
