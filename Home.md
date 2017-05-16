@@ -30,7 +30,7 @@ A implementação será feita utilizando uma abordagem de RESTful API. Na qual [
 - [Jobs](https://github.com/discentes-imd/IntegraTI-Web/wiki/Jobs)
 
 ## Referências
-[Angular 2 e 4](http://loiane.training/curso/angular-2/)
+- [Angular 2 e 4](http://loiane.training/curso/angular-2/)
 
 ### Git
 - [Closing issues via commit](https://help.github.com/articles/closing-issues-via-commit-messages/)
