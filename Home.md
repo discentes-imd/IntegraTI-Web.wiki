@@ -6,15 +6,15 @@ O projeto foi idealizado e é desenvolvido por alunos do Bacharelado em Tecnolog
 
 As ideias iniciais do projeto são:
 
-Autogerência de minicursos e eventos;
-Organizar grupos de estudos;
-Exposição de reclamações isoladas na infraestrutura;
-Repositório de trabalhos produzidos do curso com fácil contato aos criadores, como uma forma de portfólio;
-Autenticação via SIGAA;
-Área pública e área privada;
-Área para gerência de monitorias e laboratórios;
-FAQs para os ingressantes, ou um guia rápido do calouro;
-Fácil acesso a vagas de bolsas, estágios e empregos na área. 
+- Autogerência de minicursos e eventos;
+- Organização de grupos de estudos;
+- Exposição de reclamações isoladas na infraestrutura;
+- Repositório de trabalhos produzidos do curso com fácil contato aos criadores, como uma forma de portfólio;
+- Autenticação via SIGAA;
+- Área pública e área privada;
+- Área para gerência de monitorias e laboratórios;
+- FAQs para os ingressantes, ou um guia rápido do calouro;
+- Fácil acesso a vagas de bolsas, estágios e empregos na área. 
 
 # Implementação
 
